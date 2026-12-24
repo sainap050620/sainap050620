@@ -27,6 +27,7 @@ With a Bachelor's in **Computer Science** and a Master's in **Data Science** in 
 | 🎓 **Studies** | M.Sc. Data Science, TU Hamburg (expected 10/2027) · B.E. Computer Science |
 | 💼 **Working student** | Reception & customer service |
 | 🔭 **Currently building** | A classical computer-vision pipeline for surgical instrument detection (handcrafted features + SVM, Dockerised) |
+| 📚 **Currently learning** | n8n for AI workflow automation |
 | 📍 **Based in** | Hamburg, Germany · open to relocation |
 | 🗣️ **Languages** | English (fluent) · German (B2) |
 
@@ -73,7 +74,7 @@ I build with **Claude Code** as my AI pair programmer, for faster experiments, c
 <br />
 <img src="https://skillicons.dev/icons?i=git,vscode,pycharm&theme=dark" />
 <br />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
 </details>
 
 ---
@@ -83,6 +84,16 @@ I build with **Claude Code** as my AI pair programmer, for faster experiments, c
 *Click a project to expand it. Live demos open in a new page.*
 
 <details open>
+<summary><b>📨 Funding Enquiry Assistant</b> <i>(n8n learning project)</i></summary>
+<br />
+
+An **n8n** workflow that takes a company's funding enquiry from a form, uses **Gemini** to summarise the project and identify the funding topic, saves it to a data table and drafts a reply in German. Nothing is sent automatically.
+
+[![Code](https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github)](https://github.com/sainap050620/funding-enquiry-assistant)
+
+</details>
+
+<details>
 <summary><b>🛒 Retail Data Warehouse & Sales Intelligence</b></summary>
 <br />
 
